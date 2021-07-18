@@ -7,6 +7,7 @@ If anyone encounters any bug or issue with this mod, please let me know so I can
 Note: In order to see the albino listing on an existing sandbox zoo, the timer for the sale of the animals existing at the time of your last save (assuming you didn't have the mod installed) must expire so new offers appear, since sandbox saves trade listings too. In a new zoo they'll be there right away.
 
 **How to install:**
+
 Backup Main.ovl from:
 
 - steamapps\common\Planet Zoo\win64\ovldata\Content0
